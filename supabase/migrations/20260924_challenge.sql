@@ -1,0 +1,11 @@
+create table if not exists public.challenge_progress(user_id uuid not null references auth.users(id) on delete cascade,day_number int not null check(day_number between 1 and 4),completed boolean not null default false,completed_at timestamptz,primary key(user_id,day_number));
+create table if not exists public.challenge_content(day_number int primary key check(day_number between 1 and 4),title text not null,learning text default '',published boolean not null default false,updated_at timestamptz default now());
+create table if not exists public.challenge_admins(user_id uuid primary key references auth.users(id) on delete cascade);
+alter table public.challenge_progress enable row level security;alter table public.challenge_content enable row level security;alter table public.challenge_admins enable row level security;
+create policy "progress own select" on public.challenge_progress for select to authenticated using((select auth.uid())=user_id);
+create policy "progress own insert" on public.challenge_progress for insert to authenticated with check((select auth.uid())=user_id);
+create policy "progress own update" on public.challenge_progress for update to authenticated using((select auth.uid())=user_id) with check((select auth.uid())=user_id);
+create policy "content read" on public.challenge_content for select to authenticated using(published=true or exists(select 1 from public.challenge_admins a where a.user_id=(select auth.uid())));
+create policy "content admin insert" on public.challenge_content for insert to authenticated with check(exists(select 1 from public.challenge_admins a where a.user_id=(select auth.uid())));
+create policy "content admin update" on public.challenge_content for update to authenticated using(exists(select 1 from public.challenge_admins a where a.user_id=(select auth.uid()))) with check(exists(select 1 from public.challenge_admins a where a.user_id=(select auth.uid())));
+create policy "admin see self" on public.challenge_admins for select to authenticated using((select auth.uid())=user_id);
