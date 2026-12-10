@@ -1,20 +1,18 @@
-# JTM 4-Day Challenge starter
+# JTM 7-Day Challenge
 
-Upload this folder to your new GitHub repository, then import the repo into Netlify.
+Live: https://jtm4daychallenge.netlify.app — auto-deploys from `main` on Netlify.
 
 ## Netlify environment variables
-VITE_SUPABASE_URL
-VITE_SUPABASE_ANON_KEY
+VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY (set)
 
-## Included
-- Name/email/password account flow
-- JTM branded dashboard
-- Day 1 populated
-- separate audio/video placeholders
-- reflection
-- I've Finished Day 1 progress/unlock
-- Day 2–4 + bonus shell
-- admin-only Edit Learning modal
-- isolated Supabase migration with RLS
+## What's in it
+- Email/password sign-up, sign-in and password reset (Supabase Auth)
+- 7 days listed down the page; finishing a day unlocks the next
+- Each day: short learning + interactive Journal Tapping session
+  (prompt → write as a list → SUDS → 2 tapping rounds with points shown → re-rate → highlight trigger words → tap highlights → repeat to 0/1), saved per user
+- Follow-along video per day
+- Calming toolkit: breathing bubble (4-2-8), Nervous System Regulation and Tapping Meditation libraries
+- Admin (users in `challenge_admins`): Edit Day (title, subtitle, prompt, learning, video) and add/remove library videos/audio
+- Uploads go to the public Supabase Storage bucket `challenge-media`
 
-Review the SQL migration before applying it to your existing production Supabase project. After your own account exists, add your Auth UUID to `challenge_admins` to reveal Edit Learning.
+Default day content lives in `src/content.js`; edits made in the app are stored in `challenge_content`.
