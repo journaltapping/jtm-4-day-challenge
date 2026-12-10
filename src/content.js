@@ -13,6 +13,44 @@ export const DEFAULT_DAYS = [
   },
   {
     day: 2,
+    title: "Behaviour & Symptoms",
+    subtitle: "What anxiety can look like in your child's body and behaviour.",
+    prompt:
+      "Think about the signs you've noticed in your child lately — in their body and in their behaviour. Write down what you see, and what goes through your mind when you see it.",
+    learning: `## Anxiety shows up in the body
+
+Anxiety is fear, and it's a nervous system state. It isn't only in your child's thoughts — it shows up in their body too. You might notice:
+
+- **Tummy aches, feeling sick** or needing the toilet, especially before school or new situations
+- **Headaches**, feeling hot, shaky or "weird"
+- **Trouble sleeping**, bad dreams or not wanting to be alone at bedtime
+- **Changes in appetite** — not eating, or eating more
+- **Tiredness** that doesn't seem to match what they've done
+
+These feelings are real. When the body's alarm switches on, heart rate, breathing, muscles and digestion all change.
+
+## Anxiety shows up in behaviour
+
+When the nervous system senses threat, it reaches for one of three survival responses:
+
+- **Fight** — shouting, arguing, lashing out, refusing, being "controlling"
+- **Flight** — running off, avoiding, hiding in their room, endless questions and reassurance-seeking
+- **Freeze** — going quiet, blank, stuck, unable to answer or decide
+
+**Anger isn't bad behaviour. It's a nervous system that feels under threat.** And "threat" doesn't only mean danger. It can be fear, frustration, unfairness, embarrassment, overwhelm — or simply being hungry or exhausted.
+
+## A simple way to explain it to children
+
+To help children understand what's happening inside them, I use a weather picture: **Sunshine** is calm and safe, **Thunder** is fight, **Whirlwind** is flight and **Frost** is freeze. It's just a teaching tool to help them recognise the different states — not a way to describe their mood.
+
+## Get curious, not critical
+
+None of these signs on their own tells you exactly what's going on — but together they give you information. Instead of *"Why are they behaving like this?"*, try *"What might their nervous system be telling me?"*
+
+If physical symptoms are frequent or you're worried, it's always worth checking in with your GP.`,
+  },
+  {
+    day: 3,
     title: "Why Tapping?",
     subtitle: "Calming the body's alarm system.",
     prompt:
@@ -35,37 +73,7 @@ Use two or three fingertips and tap gently — firm enough to feel it, never har
 
 Tapping is simple, free and always with you. A child can tap quietly under the table at school, in the car, or in bed when the worries get loud. And when **you** use it first, you're showing them that big feelings are something we can do something with.
 
-Today you'll do your first Journal Tapping session for yourself.`,
-  },
-  {
-    day: 3,
-    title: "Your Child's Nervous System",
-    subtitle: "Fight, flight and freeze — and why it isn't bad behaviour.",
-    prompt:
-      "Think about the last time your child went into fight, flight or freeze. What happened just before, and what was happening in you while it unfolded?",
-    learning: `## Anger isn't bad behaviour
-
-**Anger isn't bad behaviour. It's a nervous system that feels under threat.**
-
-The same is true of shouting, slamming doors, running off, refusing, or going completely quiet. "Threat" doesn't only mean danger. It can be fear, frustration, unfairness, embarrassment, overwhelm — or simply being hungry or exhausted.
-
-## Three survival responses
-
-When the nervous system senses threat, it reaches for one of three responses:
-
-- **Fight** — pushing back: shouting, arguing, lashing out
-- **Flight** — getting away: running off, avoiding, refusing to go
-- **Freeze** — shutting down: going quiet, blank, stuck, unable to answer
-
-None of these are choices your child is making to be difficult. They are the body trying to keep them safe.
-
-## A simple way to explain it to children
-
-To help children understand what's happening inside them, I use a weather picture: **Sunshine** is calm and safe, **Thunder** is fight, **Whirlwind** is flight and **Frost** is freeze. It's just a teaching tool to help them recognise the different states — not a way to describe their mood.
-
-## What this changes
-
-When we see behaviour as a nervous system response, the question changes from *"How do I stop this?"* to *"What does my child need to feel safe again?"* — and that's where tapping comes in.`,
+Today's session is about the worry that sits with you most — and noticing what happens in your body as you tap.`,
   },
   {
     day: 4,
