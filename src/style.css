@@ -229,3 +229,6 @@ header{background:var(--n3)}
 .suds-btn img{width:100%;max-width:52px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.12))}
 .suds-btn.dim{opacity:.4}
 .suds-title{color:var(--n)}
+.bubble-wrap{display:flex;align-items:center;justify-content:center;width:100%;height:min(300px,78vw);overflow:visible}
+.bubble{width:min(260px,62vw);height:min(260px,62vw);flex:none;margin:0 auto;transform-origin:50% 50%}
+.bubble-text{justify-items:center;text-align:center}
