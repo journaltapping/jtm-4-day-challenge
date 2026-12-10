@@ -182,4 +182,4 @@ export const SUDS_LABELS = [
   "Calm & safe", "Calm", "Mild", "Mild", "Moderate", "Moderate",
   "Strong", "Strong", "Very strong", "Overwhelmed", "Highest distress",
 ];
-export const SUDS_COLOURS = ["#F4ECDC", "#EDE0C6", "#E2D1AE", "#D6C094", "#CAB07F", "#BDA070", "#7A869E", "#5D6B87", "#44526F", "#2F3D5A", "#1E2E48"];
+export const SUDS_COLOURS = ["#4FAE4A", "#8CC152", "#D2D445", "#F7C23F", "#F6A033", "#F2852C", "#EC6A2C", "#E2502E", "#D43A2C", "#C42F2A", "#A82424"];
