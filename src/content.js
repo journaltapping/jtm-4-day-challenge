@@ -179,7 +179,7 @@ export const POINTS = [
 ];
 
 export const SUDS_LABELS = [
-  "Calm & safe", "Calm", "Mild", "Mild", "Moderate", "Moderate",
-  "Strong", "Strong", "Very strong", "Overwhelmed", "Highest distress",
+  "Calm & safe", "Calm & safe", "Mild", "Mild", "Moderate", "Moderate",
+  "Strong", "Strong", "Overwhelmed", "Overwhelmed", "Highest distress",
 ];
 export const SUDS_COLOURS = ["#4FAE4A", "#8CC152", "#D2D445", "#F7C23F", "#F6A033", "#F2852C", "#EC6A2C", "#E2502E", "#D43A2C", "#C42F2A", "#A82424"];

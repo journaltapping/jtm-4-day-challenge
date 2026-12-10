@@ -225,3 +225,7 @@ header{background:var(--n3)}
 .locked .day-card{opacity:1;background:var(--n2);border:1.5px solid #34466a}
 .locked .day-card strong{color:#b9c0cc}.locked .day-card small,.locked .day-card .status{color:#8c97ab}
 .locked .day-card .eyebrow{color:#8a7a5c}
+
+.suds-btn img{width:100%;max-width:52px;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.12))}
+.suds-btn.dim{opacity:.4}
+.suds-title{color:var(--n)}
